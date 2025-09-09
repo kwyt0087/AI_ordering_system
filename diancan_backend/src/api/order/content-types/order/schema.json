@@ -1,0 +1,51 @@
+{
+  "collectionName": "orders",
+  "info": {
+    "name": "Order",
+    "singularName": "order",
+    "pluralName": "orders",
+    "displayName": "Order"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "userInfo": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::user-info.user-info"
+    },
+    "restaurant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::restaurant.restaurant"
+    },
+    "items": {
+      "type": "json"
+    },
+    "totalPrice": {
+      "type": "decimal",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["pending", "confirmed", "delivered", "cancelled"],
+      "default": "pending"
+    },
+    "pickupNumber": {
+      "type": "string"
+    },
+    "paymentMethod": {
+      "type": "string"
+    },
+    "paymentTime": {
+      "type": "datetime"
+    },
+    "deliveryTime": {
+      "type": "datetime"
+    },
+    "remarks": {
+      "type": "text"
+    }
+  }
+}

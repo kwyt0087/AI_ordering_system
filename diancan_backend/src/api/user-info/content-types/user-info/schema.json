@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "user_infos",
+  "info": {
+    "singularName": "user-info",
+    "pluralName": "user-infos",
+    "displayName": "UserInfo"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "vipLevel": {
+      "type": "string",
+      "required": true,
+       "default": "青铜"
+    },
+    "points": {
+      "type": "integer",
+      "required": true,
+      "default": 0
+    },
+    "openid": {
+      "type": "string",
+      "required": true
+    },
+    "nickname": {
+      "type": "string"
+    },
+    "headimgurl": {
+      "type": "string"
+    },
+    "balance": {
+      "type": "decimal",
+      "required": true,
+      "default": 0
+    },
+    "coupons": {
+      "type": "string",
+      "default": "无"
+    },
+    "orders": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::order.order",
+      "mappedBy": "userInfo"
+    }
+  }
+}

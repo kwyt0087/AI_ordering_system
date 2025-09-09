@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "wx_auth",
+  "info": {
+    "singularName": "wx-auth",
+    "pluralName": "wx-auths",
+    "displayName": "WxAuth"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "openid": {
+      "type": "string",
+      "unique": true
+    }
+  }
+}
+
